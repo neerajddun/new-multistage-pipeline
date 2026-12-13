@@ -1,1 +1,1 @@
-Multi branch pipeline in three stages staging , dev , prod .
+Multi branch pipeline in three branches staging , dev , prod .
